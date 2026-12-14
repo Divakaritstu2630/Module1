@@ -9,6 +9,15 @@ To write a Python program that prints the characters `'T'` and `'a'` using chara
 
 ## 🧾 Program
 
+
+```python
+print('T')
+print('a')
+```
+
 ## Output
+
+
+![Output](output/Question-3.png)
 
 ## Result
